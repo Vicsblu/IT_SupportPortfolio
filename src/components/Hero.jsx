@@ -86,7 +86,7 @@ export default function Hero() {
         {/* CTA buttons */}
         <div className="reveal reveal-d4" style={{ display: 'flex', gap: 14, flexWrap: 'wrap', marginBottom: 56 }}>
           <a
-            href="#"
+            href="https://drive.google.com/file/d/1u2geBG81enWRgQpTQiwxFlksMb4VqTnM/view?usp=drive_link"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: 8,
               fontFamily: 'var(--mono)', fontSize: '0.72rem', letterSpacing: '0.1em',
